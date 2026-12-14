@@ -5,7 +5,7 @@ class Product{
         name: 'Add to cart',
         exact:true,
      })
-     this.notificatio = page.locator("#bar-notification")
+     this.notification = page.locator("#bar-notification")
      this.title = page.getByRole('heading',{level:1})
    }
 

@@ -6,4 +6,12 @@ const laptop={
 
 }
 
+const tc01={
+
+}
+
+const tc02={
+    
+}
+
 module.exports={laptop}

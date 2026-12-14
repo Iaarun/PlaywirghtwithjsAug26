@@ -9,9 +9,12 @@ export default defineConfig({
   workers: process.env.CI ? 1 : undefined,
   reporter: 'html',
   use: {
+    headless:false,
+    browserName:'chromium',
     baseURL: 'https://demowebshop.tricentis.com/',
-    trace: 'on',
-    screenshot:'on'
+    trace: 'retain-on-failure',
+    screenshot:'on',
+    video: 'retain-on-failure'
   },
 
 });
