@@ -1,0 +1,27 @@
+info:
+  name: updateapi
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: http://localhost:3000/posts/FDMglF7uufg
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "title": "javascript notes available",
+        "id": "FDMglF7uufg"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
+​

@@ -1,0 +1,24 @@
+info:
+  name: createpost
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/posts
+  body:
+    type: json
+    data: |-
+      {
+          "title": "javascript notes"
+          
+        }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
+​

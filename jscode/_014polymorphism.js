@@ -25,7 +25,8 @@ dog2.speak()
 //overloading
 class AreaCalculator{
      calculateArea(length){
-       return length*length               
+       return length*length    
+       Math.sqrt(25)           
      }
 
      calculateArea(length, width){
